@@ -1,0 +1,41 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.outer{
+    background-color: blue;
+}
+.outer>.nav{
+    border: 2px solid black;
+    padding:20px;
+    height: 200px;
+}
+.nav{
+    display: flex;
+    justify-content: space-around;
+    color:white;
+    align-items: center;
+    height: 80px;
+    font-size: 40px;
+    
+}
+.nav>ul{
+    list-style: none;
+    justify-content: column;
+    align-items: center;
+    color:white;
+    gap: 40px;
+    display: flex;
+    font-size: 40px;
+    text-transform: uppercase;
+}
+.outer>.left{
+    height: 600px;
+    background-color: grey;
+    border: 2px solid black;
+    grid-row: span 2;
+}
+.outer>.right{
+    
+}

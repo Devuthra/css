@@ -1,0 +1,39 @@
+*{
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+}
+.card{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-attachment: fixed;
+}
+#card1{
+background-image: url(https://cdn.britannica.com/49/182849-050-4C7FE34F/scene-Iron-Man.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+}
+.card>h1{
+    font-size: 60px;
+    text-transform: uppercase;
+    color: white;
+    text-shadow: 0px 4px 6px black;
+}
+#card2{
+    background-image: url(https://www.superherotoystore.com/cdn/shop/articles/captain-america-marvel-comics_1200x.webp?v=1696315590);
+    background-repeat: no-repeat;
+    background-size: cover;
+    ;
+}
+#card3{
+    background-image: url(https://wallpapers.com/images/featured/hulk-6mm236yblh8z7yed.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#card4{
+    background-image: url(https://variety.com/wp-content/uploads/2015/02/spidey.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}

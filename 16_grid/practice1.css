@@ -1,0 +1,99 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+h1{
+    text-align: center;
+    font-size: 40px;
+}
+.outer{
+    height: 100vh;
+    display: grid;
+    justify-content: center;
+    align-content: center;
+    grid-template-columns: 300px 350px 350px ;
+    grid-auto-rows: 200px;
+
+
+}
+.box{
+    border: 8px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+
+}
+.outer>#box1{
+    grid-row: span 2;
+    background-image:url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQs3tJusx9oiBdPVz7UpmsZ8vE3YkWyZDCiyA&s);
+    overflow:hidden;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    font-weight: bold;
+    font-size: 30px;
+}
+.outer>#box1:hover{
+   /* transform: scale(0.5);*/
+    
+    background-position: top;
+    transition: all 2s ease-in;
+}
+.outer>#box2{
+    background-image:url(https://static.vecteezy.com/system/resources/thumbnails/014/028/718/small_2x/majestic-closeup-view-of-calm-sea-water-waves-with-orange-sunrise-sunset-sunlight-tropical-island-beach-landscape-exotic-shore-coast-summer-vacation-holiday-amazing-nature-scenic-relax-paradise-photo.jpg) ;
+    color: white;
+    font-weight: bold;
+    font-size: 30px;
+    background-position: top;
+    transition: all 2s ease-in;
+
+}
+.outer>#box3{
+    background-image:url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSg6pi0Q6FCw_UpPuuRDUyW2in3skGluB6-Tw&s) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    font-weight: bold;
+    font-size: 30px;
+}
+.outer>#box4{
+    grid-column: span 2;
+    background-image:url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2KN7Hmv-tnxl8pt4SnaH-P6yfJimPFX3kYA&s) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    font-weight: bold;
+    font-size: 30px;
+}
+.outer>#box5{
+    background-image:url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuGgJLBvhvbnpfJeP56EE2dZ4imIL9qe1KTA&s) ;
+    
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    font-weight: bold;
+    font-size: 30px;
+    
+}
+.outer>#box6{
+    background-image: url(https://images.pexels.com/photos/33044/sunflower-sun-summer-yellow.jpg?cs=srgb&dl=pexels-pixabay-33044.jpg&fm=jpg);
+    
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    font-weight: bold;
+    font-size: 30px;
+
+}
+.outer>#box7{
+    background-image:url(https://cdn.britannica.com/05/155405-050-F8969EE6/Spring-flowers-fruit-trees-bloom.jpg) ;
+    
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    font-weight: bold;
+    font-size: 30px;
+    
+}

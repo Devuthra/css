@@ -1,0 +1,65 @@
+header >button{
+    background-color: gray;/*background color */
+    color: white;/*font color*/
+    font-size: 18px;
+    font-weight: bold;
+
+}
+header >button:hover{/* when cursor moves near color change*/
+    background-color: red;
+    color: black;
+}
+header >button:active{
+    background-color: green;
+    color: white;
+}
+header >ol>li:nth-child(5){
+    color:purple;
+}
+
+header>ol>li:nth-child(2n+1){
+    background-color: gray;
+}
+
+header>ol>li:nth-child(1){
+    color: rgb(88, 179,148);
+    font-weight: bold;
+}
+
+header>ol>li:nth-child(2){
+    color: brown;
+}
+.box >h1:nth-child(3){
+    color: red;
+}
+main >h1{
+    color: blueviolet;
+    text-align: center;
+}
+main>p::first-letter{
+    font-size: 35px;
+}
+main>p::first-line{
+    font-style: italic;
+    font-weight: bold;
+}
+main>h1::after{
+    content: "!!";
+}
+main>h1::before{
+    content:"hii";
+}
+main >p::selection{
+    background-color: brown;
+    color: white;
+}
+main >ul >li::marker{
+    color:rgb(84,31,113);
+}
+main >ul>li::li:nth-child(2n)::marker{
+    color:brown;
+}
+input[type="text"]{
+    background-color: red;
+}
+

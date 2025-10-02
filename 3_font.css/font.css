@@ -1,0 +1,53 @@
+
+
+header >h1{
+    color: aliceblue;
+    text-transform: uppercase;
+}
+
+header >p{
+    font-size: 40px;
+}
+
+
+
+
+header{
+    background-color:purple;
+    height: 200px;
+}
+
+
+
+
+
+header > p{
+    color: blue;
+    font-size:20px ;
+    font-weight: bold;
+    font-style: italic;
+
+}
+main >h1{
+    text-align: center;/*center,right,lft,*/
+    text-transform: uppercase;/*upper and lower case,capitalize*/
+    text-decoration: underline;/*test in underline,overline*/
+    letter-spacing: 2px;/*gap inbetween letters*/
+    color: red;/*color is also text property*/
+    text-shadow: 2px 2px 2px black;/* shadow x,y,color*/
+}
+main >p{
+    text-align: justify;
+    text-transform: capitalize;
+    word-spacing: 5px;/*space inbetween words in paragraph*/
+    text-indent: 50px;/*starting tab space*/
+    font-size: 18px;
+    font-style: italic;
+    font-weight: bold;
+
+}
+section >h3{
+    text-transform: uppercase;
+    text-decoration: underline;
+    letter-spacing: 1.5px;
+}

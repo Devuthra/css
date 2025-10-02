@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+.card1{
+    
+    height: 300px;
+    width: 500px;
+    /*padding:20px;*/
+    /*margin:20px;*/
+    /* padding-top:20px
+     padding-left:10px
+    padding-right:4px
+    padding-botton:10px*/
+    background-color: pink;
+    margin-top: 30px;
+    margin-bottom: 50px;
+    margin-left: 40px;
+
+    border-width: 5px;
+    border-style: solid;
+    border-color:black;
+
+}
+.card1 >button, .card2>button{
+    margin-top:20px;
+    padding:5px;
+}
+card1 >p, .card2 >p{
+    padding: top 10px;
+}
+.card1b{
+    background-color: red;
+}
+.card2{
+    height: 300px;
+    width: 500px;
+    background-color: pink;
+    margin-top: 30px;
+    margin-bottom: 50px;
+    margin-left: 40px;
+
+    border-width: 5px;
+    border-style: solid;
+    border-color:black;
+}
+.box1{
+    height: 200px;
+    width: 300px;
+    border: 10px solid black;
+    background-color: antiquewhite;
+    padding: 20px;
+}
+.box2{
+    height: 200px;
+    width: 300px;
+    background-color: aqua;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
